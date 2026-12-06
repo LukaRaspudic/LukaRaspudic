@@ -27,7 +27,7 @@ registers, compliance, lifecycle forecasts, capital plans and projects on the we
 
 #### Background
 Before Kairos, I worked as a data analyst and automation specialist, building automated reporting in
-VBA, SQL and Java.
+VBA, SQL and Java for ANZ.
 
 #### Outside work
 I build personal projects in Python, including quantitative market research and backtesting tools.
